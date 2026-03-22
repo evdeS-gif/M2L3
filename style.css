@@ -6,7 +6,14 @@ body {
 }
 
 h1 {
+    animation: color-change 3s infinite;
     color: #e8e5f3; /* Başlık rengi */
     font-size: 24px; /* Başlık yazı tipi boyutu */
     font-family: Georgia, serif; /* Başlıkta kullanılan yazı tipi ailesi */
+}
+
+@keyframes color-change {
+  0%   { color: blue; }
+  50%  { color: rgb(4, 4, 36); }
+  100% { color: rgb(45, 45, 201); }
 }
